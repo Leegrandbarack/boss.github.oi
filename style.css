@@ -1,0 +1,116 @@
+/* Style global */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* En-tête */
+header {
+    background: linear-gradient(135deg, #4CAF50, #2e7d32);
+    color: white;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+header p {
+    margin: 5px 0 0;
+    font-style: italic;
+}
+
+/* Barre de navigation */
+nav {
+    background: #333;
+    display: flex;
+    justify-content: center;
+    padding: 12px 0;
+}
+nav a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+nav a:hover {
+    color: #4CAF50;
+}
+
+/* Conteneur principal */
+.container {
+    width: 85%;
+    margin: 30px auto;
+}
+
+/* Section des posts */
+.post {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.post h3 {
+    margin-top: 0;
+    color: #2e7d32;
+}
+.post p {
+    margin: 8px 0;
+}
+
+/* Formulaire */
+form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+form input, form textarea {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+}
+form input:focus, form textarea:focus {
+    border-color: #4CAF50;
+    outline: none;
+    box-shadow: 0 0 5px rgba(76,175,80,0.5);
+}
+form button {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background 0.3s;
+}
+form button:hover {
+    background: #2e7d32;
+}
+.post-image {
+    width: 100%;          /* occupe toute la largeur du post */
+    max-width: 500px;     /* limite la taille */
+    display: block;
+    margin: 15px auto;    /* centre l’image */
+    border-radius: 8px;   /* coins arrondis */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* effet d’ombre */
+}
+.section-manioc {
+  background-image: url('https://copilot.microsoft.com/th/id/BCO.a627cf84-1b63-4632-94ba-772cd8925175.png');
+  background-size: cover;
+  background-position: center;
+}
+
+
